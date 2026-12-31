@@ -20,4 +20,4 @@
 3. 구현 방식 비교 후 선택
 4. 설계서 완성 → 승인 → 구현 계획 → 구현
 
-결정 사항 전체는 [설계 초안](../superpowers/specs/2026-12-30-letter-battle-design.md)에 있다. 아직 코드는 없다.
+결정 사항 전체는 [설계 초안](../../games/battle-royale/design.md)에 있다. 아직 코드는 없다.
